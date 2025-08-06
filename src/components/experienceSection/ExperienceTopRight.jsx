@@ -1,17 +1,18 @@
 const ExperienceTopRight = () => {
   return (
-    <div className="xl:w-[25%] lg:w-[30%] border border-lightBrown p-4 rounded-xl">
-      <p className="text-lg text-center text-lightGrey">
-        I specialize in{" "}
-        <span className="font-bold text-white">
-          React and modern JavaScript
+    <div className="xl:w-[25%] lg:w-[30%] border border-textMuted p-4 rounded-xl">
+      <p className="text-lg text-center text-textSecondary">
+        I specialize in the{" "}
+        <span className="font-bold text-textPrimary">
+          MERN stack (MongoDB, Express.js, React, Node.js)
         </span>
-        , leveraging best practices to create scalable and maintainable
-        solutions. <br />
-        My experience spans working on diverse projects, from small business
-        websites to{" "}
-        <span className="font-bold text-white">complex front-end systems</span>,
-        always aiming for clean code and exceptional user experiences.
+        along with{" "}
+        <span className="font-bold text-textPrimary">TypeScript, PHP, and MySQL</span>.
+        <br />
+        I've worked on{" "}
+        <span className="font-bold text-textPrimary">portfolio websites, real-time applications</span>, and{" "}
+        <span className="font-bold text-textPrimary">backend-integrated systems</span>.
+        I aim to write clean, maintainable code and deliver smooth user experiences with solid database support.
       </p>
     </div>
   );

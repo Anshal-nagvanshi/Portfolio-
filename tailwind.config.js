@@ -10,43 +10,61 @@ export default {
       "2xl": "1536px",
     },
     colors: {
-      /* brown: "#53423e",
-      lightBrown: "#645550",
-      darkBrown: "#2d2421",
-      black: "#1e1917",
-      white: "#f1e1d9",
-      cyan: "#5fcfdd",
-      lightCyan: "#88e5f0",
-      darkCyan: "#009fb3",
-      orange: "#f0a94f",
-      lightOrange: "#fac27b",
-      darkOrange: "#d28422",
-      grey: "#626965",
-      lightGrey: "#8a938e",
-      darkGrey: "#3f4441",
-       */
-      brown: "#53423e",
-      lightBrown: "#645550",
-      darkBrown: "#2c2523",
-      black: "#1e1917",
-      white: "#f1e1d9",
-      cyan: "#15d1e9",
-      lightCyan: "#88e5f0",
-      darkCyan: "#009fb3",
-      orange: "#fb9718",
-      lightOrange: "#fac27b",
-      darkOrange: "#d28422",
-      grey: "#626965",
-      lightGrey: "#978580",
-      darkGrey: "#3f4441",
+      /* Ultra Dark Color Palette */
+      primary: "#4f46e5", // Darker Indigo
+      secondary: "#db2777", // Darker Pink
+      accent: "#0891b2", // Darker Cyan
+      success: "#059669", // Darker Emerald
+      warning: "#d97706", // Darker Amber
+      danger: "#dc2626", // Darker Red
+      
+      /* Ultra Dark Background Colors */
+      dark: "#000000", // Pure Black
+      darker: "#000000", // Pure Black
+      light: "#0f0f0f", // Very Dark Gray
+      
+      /* Dark Text Colors */
+      textPrimary: "#ffffff", // Pure White
+      textSecondary: "#9ca3af", // Dark Gray
+      textMuted: "#4b5563", // Darker Gray
+      
+      /* Gradient Colors */
+      gradientStart: "#1e1b4b", // Dark Indigo
+      gradientEnd: "#312e81", // Darker Indigo
+      gradientAccent: "#831843", // Dark Pink
+      gradientAccentEnd: "#be185d", // Darker Pink
+      
+      /* Legacy Colors (keeping for compatibility) */
+      brown: "#4f46e5",
+      lightBrown: "#6366f1",
+      darkBrown: "#3730a3",
+      black: "#000000",
+      white: "#ffffff",
+      cyan: "#0891b2",
+      lightCyan: "#0e7490",
+      darkCyan: "#155e75",
+      orange: "#d97706",
+      lightOrange: "#ea580c",
+      darkOrange: "#c2410c",
+      grey: "#4b5563",
+      lightGrey: "#6b7280",
+      darkGrey: "#374151",
     },
     extend: {
       boxShadow: {
-        cyanShadow: "0px 0px 20px 0px rgba(94, 206, 220, 0.5)",
-        cyanBigShadow: "10px 10px 1000px 500px rgba(94, 206, 220, 0.3)",
-        cyanMediumShadow: "10px 10px 200px 150px rgba(94, 206, 220, 0.5)",
-        orangeBigShadow: "10px 10px 10000px 500px rgba(240, 169, 79, 0.3)",
-        orangeMediumShadow: "10px 10px 2000px 150px rgba(240, 169, 79, 0.5)",
+        primaryShadow: "0px 0px 20px 0px rgba(99, 102, 241, 0.5)",
+        primaryBigShadow: "10px 10px 1000px 500px rgba(99, 102, 241, 0.3)",
+        primaryMediumShadow: "10px 10px 200px 150px rgba(99, 102, 241, 0.5)",
+        secondaryBigShadow: "10px 10px 10000px 500px rgba(236, 72, 153, 0.3)",
+        secondaryMediumShadow: "10px 10px 2000px 150px rgba(236, 72, 153, 0.5)",
+        accentShadow: "0px 0px 20px 0px rgba(6, 182, 212, 0.5)",
+        accentBigShadow: "10px 10px 1000px 500px rgba(6, 182, 212, 0.3)",
+      },
+      backgroundImage: {
+        'gradient-primary': 'linear-gradient(135deg, #1e1b4b 0%, #312e81 100%)',
+        'gradient-secondary': 'linear-gradient(135deg, #831843 0%, #be185d 100%)',
+        'gradient-accent': 'linear-gradient(135deg, #0891b2 0%, #155e75 100%)',
+        'gradient-dark': 'linear-gradient(135deg, #000000 0%, #0f0f0f 100%)',
       },
     },
     fontFamily: {

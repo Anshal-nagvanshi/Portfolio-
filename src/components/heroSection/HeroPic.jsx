@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { fadeIn } from "../../framerMotion/variants";
 import { PiHexagonThin } from "react-icons/pi";
+import screenshot from "../../assets/Screenshot 2025-08-04 220316.png";
 
 const HeroPic = () => {
   return (
@@ -12,8 +13,8 @@ const HeroPic = () => {
       className=" h-full flex items-center justify-center "
     >
       <img
-        src="../../public/images/HexaPic.png"
-        alt="Abdelrahman Qassem"
+        src={screenshot}
+        alt="Portfolio Screenshot"
         className="max-h-[450px] w-auto"
       />
 

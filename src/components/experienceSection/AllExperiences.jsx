@@ -5,34 +5,32 @@ import { fadeIn } from "../../framerMotion/variants";
 
 const experiences = [
   {
-    job: "Front-End Developer",
-    company: "Alex Apps",
-    date: "2022 - Present",
+    job: "Full Stack Developer",
+    company: "Personal Projects",
+    date: "2025 - Present",
     responsibilities: [
-      "Implementing reusable components.",
-      "Participating in large scale application.",
-      "Working on the performance of web applications.",
-      "Generating new ideas for better user experience.",
+      "Building responsive web applications using MERN stack (MongoDB, Express.js, React, Node.js).",
+      "Creating dynamic user interfaces with modern design principles.",
     ],
   },
   {
-    job: "Course Instructor",
-    company: "Nucamp",
-    date: "2023 - Present",
+    job: "Web Developer",
+    company: "Freelance Projects",
+    date: "2025 - Present",
     responsibilities: [
-      "Explaining and facilitating web development concepts.",
-      "Help students with their assignments and grade them weekly.",
-      "Provide support for students through their learning journey.",
+      "Working with TypeScript, PHP, and MySQL for full-stack development.",
+      "Building clean, maintainable code with best practices.",
+      "Delivering smooth user experiences with solid database support.",
     ],
   },
   {
-    job: "Course Instructor",
-    company: "Sprints",
-    date: "2024 - Present",
+    job: "Portfolio Development",
+    company: "Self-Learning Projects",
+    date: "2025 - Present",
     responsibilities: [
-      "Teaching JavaScript, React and TailwindCSS.",
-      "Participating in preparing course materials.",
-      "Helping students through their way in learning web development technologies.",
+      "Creating showcase projects to demonstrate technical skills.",
+      "Experimenting with different technologies and frameworks.",
+      "Building a strong foundation in full-stack development.",
     ],
   },
 ];
